@@ -35,14 +35,13 @@ body{
     width:80px;
     height:80px;
     background-color: rgb(104, 34, 169);
-    
     text-align: center;
     align-items: center;
     justify-content: center;
 }
 img{
   margin-right:10px;
-    margin-bottom: 10px;
+  margin-bottom: 10px;
 }
 .Reset{
     padding:10px 10px 10px 10px;
@@ -65,13 +64,70 @@ img{
 [list]{
     font-size:50px;
     cursor: pointer;
-    
     text-align: center;
    
 }
 [list]p{
     text-align: center;
     position:relative;
-    bottom:40px;
-    
+    bottom:40px;   
+}
+
+@media(max-width:228px){
+
+    body{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        /* width:100%; */
+    }
+
+   .outer-box{
+    /* width:100px; */
+    margin-left:5px;
+    width:40%;
+    height:auto;
+    display:flex;
+    align-items:center;
+    justify-content: center;
+    text-align: center;
+}
+.container{
+   gap:2px;
+}
+
+.box{
+    width:20px;
+    height:20px;
+}
+
+.comments{
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+[list]{
+    font-size:10px;
+    cursor: pointer;
+    text-align: center;   
+}
+.moves{
+   font-size:10px;
+}
+.scores{
+    font-size:10px;
+}
+
+}
+@media(max-width:535px){
+    body{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        /* width:100%; */
+    }
 }

@@ -84,19 +84,3 @@ reset.addEventListener("click",()=>{
 
 
 
-
-
-// shuffle();
-
-// shuffle function
-// function shuffle() {
-//     let container = document.querySelector(".container");
-//     let arr = Array.from(container.children);
-
-//     arr.sort(() => Math.random() - 0.5);
-
-//     arr.forEach(card => {
-//         card.textContent = "?";  // hide emojis
-//         container.appendChild(card);
-//     });
-// }
