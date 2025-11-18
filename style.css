@@ -1,15 +1,15 @@
-/* *{
+*{
     padding:0px;
     margin:0px;
     box-sizing: border-box;
-} */
+}
 body{
      display:flex;
      justify-content:center;
      align-items:center;
 }
 .outer-box{
-    border:2px solid black;
+    /* border:2px solid black; */
     background-color: azure;
     width:400px;
     height:auto;
@@ -17,7 +17,8 @@ body{
     align-items:center;
     justify-content: center;
     text-align: center;
-    padding: 20px;
+    /* padding: 20px; */
+    margin: 20px;
 
 }
 .container{
@@ -73,7 +74,17 @@ img{
     bottom:40px;   
 }
 
-@media(max-width:228px){
+@media(max-width:720px){
+    body{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        /* width:100%; */
+    }
+}
+
+@media(max-width:480px){
 
     body{
         display: flex;
@@ -85,8 +96,9 @@ img{
 
    .outer-box{
     /* width:100px; */
-    margin-left:5px;
-    width:40%;
+    /* margin-left:5px; */
+    margin: 20px;
+    width:auto;
     height:auto;
     display:flex;
     align-items:center;
@@ -97,10 +109,10 @@ img{
    gap:2px;
 }
 
-.box{
+/* .box{
     width:20px;
     height:20px;
-}
+} */
 
 .comments{
     display:flex;
@@ -109,11 +121,11 @@ img{
     align-items: center;
 }
 
-[list]{
+/* [list]{
     font-size:10px;
     cursor: pointer;
     text-align: center;   
-}
+} */
 .moves{
    font-size:10px;
 }
@@ -122,12 +134,4 @@ img{
 }
 
 }
-@media(max-width:535px){
-    body{
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        flex-wrap: wrap;
-        /* width:100%; */
-    }
-}
+
